@@ -27,5 +27,5 @@ A game in which you have to ignite havoc and please the god of corvids.
             DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE 
    TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION 
 
-  0. You just DO WHAT THE FUCK YOU WANT TO.z
+  0. You just DO WHAT THE FUCK YOU WANT TO.
 ```
